@@ -1,8 +1,8 @@
 {
-  "version": "1.9.9",
+  "version": "1.10.1",
   "notes": [
-    "恢复完整历史日志，优化更新按钮与下载进度"
+    "布局优化，尤其是对手机端"
   ],
-  "url": "https://github.com/aqh5689-ai/worklog-update/releases/download/v1.9.9/worklog-1.9.9.apk",
-  "publishedAt": "2026-12-06"
+  "url": "https://github.com/aqh5689-ai/worklog-update/releases/download/v1.10.1/worklog-1.10.1.apk",
+  "publishedAt": "2026-12-07"
 }
