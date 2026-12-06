@@ -1,10 +1,7 @@
-json
-
-
 {
   "version": "1.9.9",
   "notes": [
-    "优化日志逻辑"
+    "恢复完整历史日志，优化更新按钮与下载进度"
   ],
   "url": "https://github.com/aqh5689-ai/worklog-update/releases/download/v1.9.9/worklog-1.9.9.apk",
   "publishedAt": "2026-12-06"
